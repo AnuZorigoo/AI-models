@@ -7,7 +7,6 @@ import { ImageAnalysis } from "./_components/ImageAnalysis";
 import { ImageCreator } from "./_components/ImageCreator";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
-import { ChatAssistant } from "./_components/ChatAssistant";
 import ChatWidget from "./_components/ChatWidget";
 
 export default function Home() {

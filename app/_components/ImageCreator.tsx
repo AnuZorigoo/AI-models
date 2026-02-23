@@ -54,7 +54,7 @@ export const ImageCreator = () => {
         What food image do you want? Describe it briefly.
       </p>
 
-      <div className="flex flex-col items-end w-full gap-2 max-w-2xl">
+      <div className="flex flex-col justify-end items-end w-full gap-2">
         <Input
           placeholder="Хоолны тайлбар..."
           className="h-14 p-4"
@@ -63,7 +63,7 @@ export const ImageCreator = () => {
         />
 
         <Button
-          className="bg-primary w-32"
+          className="bg-zinc-800 hover:bg-zinc-700"
           onClick={handleGenerate}
           disabled={isGenerating}
         >

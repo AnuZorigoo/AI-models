@@ -81,28 +81,7 @@ export default function ChatWidget() {
           <MessageCircle className="h-6 w-6" />
         )}
       </button>
-      {isOpen && (
-        <div className="chat-widget">
-          <div className="messages">
-            {messages.map((message, index) => (
-              <div key={index} className={`message ${message.role}`}>
-                {message.content}
-              </div>
-            ))}
-            {isLoading && <div className="message assistant">Thinking...</div>}
-            <div ref={messagesEndRef} />
-          </div>
-          <form onSubmit={handleSubmit}>
-            <input
-              type="text"
-              value={input}
-              onChange={(e) => setInput(e.target.value)}
-              placeholder="Type a message..."
-            />
-            <button type="submit">Send</button>
-          </form>
-        </div>
-      )}
+
       {isOpen && (
         <div className="fixed bottom-24 right-6 z-50 flex h-125 w-95 flex-col overflow-hidden rounded-xl border bg-white shadow-2xl">
           <div className="flex items-center justify-between border-b bg-zinc-800 px-4 py-3 text-white">
